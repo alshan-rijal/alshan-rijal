@@ -29,6 +29,7 @@
 <hr>
 
 <!-- ======================= ABOUT ======================= -->
+<!-- ======================= ABOUT ======================= -->
 <h2>👨‍💻 About Me</h2>
 
 <table>
@@ -37,9 +38,14 @@
 
 <h3>🚀 What I'm Building</h3>
 
-<img src="assets/swadghar.png" alt="Swad Ghar logo" height="120" />
+<img src="assets/swadghar.png" alt="Swad Ghar logo" height="80" />
+&nbsp;&nbsp;&nbsp;
+<img src="assets/projects/sajha.png" alt="Sajha Pahal logo" height="80" />
 <br><br>
-Currently working on <b>Swad Ghar</b> (Damak, Jhapa), a project I'm building from the ground up, turning an idea into software people can actually use.
+
+<b>Swad Ghar</b> (Damak, Jhapa): a project I'm building from the ground up, turning an idea into software people can actually use.
+<br><br>
+<b>Sajha Pahal</b> (Itahari): a civic tech platform where people report local infrastructure issues, view problem zones on a map, and coordinate community action. Built with Next.js, Supabase and Leaflet.
 <br><br>
 I enjoy turning ideas into practical software and experimenting with AI/ML technologies.
 
@@ -58,7 +64,6 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 </td>
 </tr>
 </table>
-
 <hr>
 
 <!-- ======================= PROJECTS ======================= -->
