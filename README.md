@@ -5,15 +5,15 @@
     width="100%"
   />
 </p>
-
+ 
 <h1 align="center">Hi 👋, I'm Alshan Rijal</h1>
-
+ 
 <p align="center">
   <a href="https://github.com/alshan-rijal">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=Learning+AI%2FML+and+Cloud;Building+practical+full-stack+solutions;Currently+building+Swad+Ghar;Debug.+Build.+Learn.+Repeat." alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=Learning+AI%2FML+and+Cloud;Building+practical+full-stack+solutions;Currently+building+Swad+Ghar+and+RollCard;Debug.+Build.+Learn.+Repeat." alt="Typing animation" />
   </a>
 </p>
-
+ 
 <p align="center">
   <a href="https://alshanrijal.com.np">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=white" />
@@ -25,49 +25,49 @@
     <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
+ 
 <hr>
-
+ 
 <!-- ======================= ABOUT ======================= -->
 <h2>👨‍💻 About Me</h2>
-
+ 
 <table>
 <tr>
 <td width="50%" valign="top">
-
+ 
 <h3>🚀 What I'm Building</h3>
-
-<img src="assets/projects/sajha.png" alt="Sajha Pahal logo" height="120" />
+ 
+<img src="assets/projects/rollcard.png" alt="RollCard logo" height="120" />
 <br><br>
-
-<b>Sajha Pahal</b> (Itahari): a civic tech platform where people report local infrastructure issues, view problem zones on a map, and coordinate community action. Built with Next.js, Supabase and Leaflet.
+ 
+<b>RollCard</b>: an ID card generator that turns student or member details into clean, print-ready ID cards in a few clicks.
 <br><br>
 I enjoy turning ideas into practical software and experimenting with AI/ML technologies.
-
+ 
 </td>
 <td width="50%" valign="top">
-
+ 
 <h3>📚 What I'm Learning</h3>
-
+ 
 🤖 Artificial Intelligence & Machine Learning<br>
 🐍 Python<br>
 ☁️ AWS & Cloud Computing<br>
 🌐 Full-Stack Development<br>
 ⚛️ MERN Stack<br>
 🧠 AI model development, training & deployment
-
+ 
 </td>
 </tr>
 </table>
 <hr>
-
+ 
 <!-- ======================= PROJECTS ======================= -->
 <h2>🚀 Featured Projects</h2>
-
+ 
 <p align="center">
   <i>Pinned from my GitHub profile. Click any button to open the repository or live demo.</i>
 </p>
-
+ 
 <!-- Swad Ghar -->
 <table>
 <tr>
@@ -85,7 +85,32 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 </td>
 </tr>
 </table>
-
+ 
+<!-- RollCard -->
+<table>
+<tr>
+<td width="140" align="center">
+  <img src="assets/projects/rollcard.png" width="100" alt="RollCard" />
+</td>
+<td>
+  <h3>RollCard</h3>
+  An ID card generator that creates print-ready ID cards from user details. Currently in the works.<br><br>
+  <img src="https://img.shields.io/badge/In_progress-DC2626?style=flat-square" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" /><br><br>
+  <a href="https://github.com/alshan-rijal/RollCard">
+    <img src="https://img.shields.io/badge/View_repository_%E2%86%92-F97316?style=for-the-badge" />
+  </a>
+  <!-- Add a live demo button here once it's deployed:
+  <a href="YOUR_LIVE_URL">
+    <img src="https://img.shields.io/badge/Live_demo-111827?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  -->
+</td>
+</tr>
+</table>
+ 
 <!-- Sahara Hospitality Suite -->
 <table>
 <tr>
@@ -110,7 +135,7 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 </td>
 </tr>
 </table>
-
+ 
 <!-- KamKhoj -->
 <table>
 <tr>
@@ -133,7 +158,7 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 </td>
 </tr>
 </table>
-
+ 
 <!-- Metamorph -->
 <table>
 <tr>
@@ -155,7 +180,7 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 </td>
 </tr>
 </table>
-
+ 
 <!-- VAC Tech Jr Website -->
 <table>
 <tr>
@@ -172,7 +197,7 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 </td>
 </tr>
 </table>
-
+ 
 <!-- Portfolio -->
 <table>
 <tr>
@@ -195,7 +220,7 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 </td>
 </tr>
 </table>
-
+ 
 <!-- Sajha Pahal -->
 <table>
 <tr>
@@ -219,23 +244,23 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 </td>
 </tr>
 </table>
-
+ 
 <p align="center">
   <a href="https://github.com/alshan-rijal?tab=repositories">
     <img src="https://img.shields.io/badge/View%20All%20Repositories-111827?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
+ 
 <hr>
-
+ 
 <!-- ======================= TECH STACK ======================= -->
 <h2>🛠️ Languages & Tools</h2>
-
+ 
 <h3>💻 Languages</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,php" />
 </p>
-
+ 
 <h3>🌐 Web Development</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,angular,vue" />
@@ -243,27 +268,27 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,flask" />
 </p>
-
+ 
 <h3>🗄️ Databases & Backend</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,firebase,supabase" />
 </p>
-
+ 
 <h3>🤖 AI / Machine Learning</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
 </p>
-
+ 
 <h3>☁️ Cloud & Development Tools</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,bash,vscode" />
 </p>
-
+ 
 <hr>
-
+ 
 <!-- ======================= CURRENT FOCUS ======================= -->
 <h2>🎯 Current Focus</h2>
-
+ 
 <table align="center">
 <tr>
 <td align="center" width="20%">🤖<br><b>AI / ML</b></td>
@@ -273,17 +298,17 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 <td align="center" width="20%">🔬<br><b>Research</b></td>
 </tr>
 </table>
-
+ 
 <p align="center">
   Building intelligent systems, learning modern technologies,
   and turning ideas into practical applications.
 </p>
-
+ 
 <hr>
-
+ 
 <!-- ======================= WHAT I BUILD ======================= -->
 <h2>💡 What I Like Building</h2>
-
+ 
 <table align="center">
 <tr>
 <td align="center">🤖<br><b>AI Systems</b></td>
@@ -293,12 +318,12 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
 <td align="center">🌐<br><b>Full-Stack Apps</b></td>
 </tr>
 </table>
-
+ 
 <hr>
-
+ 
 <!-- ======================= GITHUB ======================= -->
 <h2>📈 GitHub</h2>
-
+ 
 <p align="center">
   <a href="https://github.com/alshan-rijal">
     <img src="https://img.shields.io/github/followers/alshan-rijal?style=for-the-badge&label=Followers" />
@@ -310,16 +335,16 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
     <img src="https://img.shields.io/badge/Repositories-View%20All-111827?style=for-the-badge&logo=github" />
   </a>
 </p>
-
+ 
 <p align="center">
   <i>Check my GitHub profile for my live contribution graph, repositories and activity.</i>
 </p>
-
+ 
 <hr>
-
+ 
 <!-- ======================= CONNECT ======================= -->
 <h2>🤝 Let's Connect</h2>
-
+ 
 <p align="center">
   <a href="https://alshanrijal.com.np">
     <img src="https://skillicons.dev/icons?i=html" width="45"/>
@@ -337,30 +362,30 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
     <img src="https://skillicons.dev/icons?i=youtube" width="45"/>
   </a>
 </p>
-
+ 
 <p align="center">
   <a href="https://alshanrijal.com.np">🌐 alshanrijal.com.np</a>
   &nbsp; • &nbsp;
   <a href="mailto:contact@alshanrijal.com.np">✉️ contact@alshanrijal.com.np</a>
 </p>
-
+ 
 <hr>
-
+ 
 <!-- ======================= PROFILE VIEWS ======================= -->
 <p align="center">
   <img
     src="https://komarev.com/ghpvc/?username=alshan-rijal&style=for-the-badge&color=111827&label=PROFILE+VIEWS"
   />
 </p>
-
+ 
 <p align="center">
   <b>💡 Debug. Build. Learn. Repeat.</b>
 </p>
-
+ 
 <p align="center">
   <i>Always learning. Always building.</i>
 </p>
-
+ 
 <!-- FOOTER -->
 <p align="center">
   <img
@@ -368,3 +393,4 @@ I enjoy turning ideas into practical software and experimenting with AI/ML techn
     width="100%"
   />
 </p>
+ 
